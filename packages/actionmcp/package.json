@@ -83,7 +83,7 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "@types/react": "^19.2.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.0",
     "@valibot/to-json-schema": "^1.8.0",
     "@vitest/coverage-v8": "^5.0.0",
